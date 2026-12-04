@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, Sparkles, ArrowRight, Star } from 'lucide-react';
+import { ShieldCheck, Sparkles, ArrowRight, Star, MapPin } from 'lucide-react';
 
 export function Hero() {
   return (
@@ -13,9 +13,9 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-1.5">
-              <Sparkles className="h-4 w-4 text-amber-400" />
+              <MapPin className="h-4 w-4 text-amber-400" />
               <span className="text-xs font-black uppercase tracking-wider text-amber-400">
-                Премиальный детейлинг авто в Москве
+                Премиальный детейлинг в Пятигорске
               </span>
             </div>
 
@@ -27,7 +27,7 @@ export function Hero() {
             </h1>
 
             <p className="max-w-xl mx-auto lg:mx-0 text-sm sm:text-base text-gray-400 leading-relaxed">
-              Профессиональная детальная мойка, полировка премиальными пастами, керамические покрытия и бронирование полиуретановой пленкой PPF с гарантией качества.
+              Профессиональная детальная мойка, полировка премиальными пастами, керамические покрытия и бронирование полиуретановой пленкой PPF в Пятигорске с гарантией качества. Точные сроки выполнения.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -71,7 +71,7 @@ export function Hero() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80"
-                  alt="Детейлинг суперкара"
+                  alt="Детейлинг суперкара в Пятигорске"
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent opacity-80" />

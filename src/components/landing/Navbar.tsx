@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Shield, PhoneCall, Menu, X } from 'lucide-react';
+import { Shield, PhoneCall, Menu, X, MapPin } from 'lucide-react';
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -15,7 +15,7 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-gray-950/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-gray-950/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2.5">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400 ring-1 ring-amber-500/30">
@@ -26,7 +26,7 @@ export function Navbar() {
               BLACKVEX
             </span>
             <span className="block text-[10px] font-bold text-amber-400 uppercase tracking-widest">
-              Detailing Studio
+              Detailing Pyatigorsk
             </span>
           </div>
         </div>
@@ -47,12 +47,16 @@ export function Navbar() {
         </nav>
 
         <div className="hidden md:flex items-center gap-4">
+          <div className="flex items-center gap-1.5 text-xs text-gray-400">
+            <MapPin className="h-3.5 w-3.5 text-amber-400" />
+            <span>Пятигорск</span>
+          </div>
           <a
-            href="tel:+79991234567"
+            href="tel:+79886543210"
             className="flex items-center gap-2 text-xs font-mono font-bold text-white hover:text-amber-400 transition"
           >
             <PhoneCall className="h-4 w-4 text-amber-400" />
-            +7 (999) 123-45-67
+            +7 (988) 654-32-10
           </a>
           <button
             onClick={() => scrollToSection('booking')}
@@ -97,12 +101,16 @@ export function Navbar() {
             Контакты
           </button>
           <div className="pt-4 border-t border-white/10 flex flex-col gap-3">
+            <div className="flex items-center gap-2 text-xs text-gray-400">
+              <MapPin className="h-4 w-4 text-amber-400" />
+              <span>г. Пятигорск, Черкесское шоссе, 15</span>
+            </div>
             <a
-              href="tel:+79991234567"
+              href="tel:+79886543210"
               className="flex items-center gap-2 text-sm font-mono font-bold text-amber-400"
             >
               <PhoneCall className="h-4 w-4" />
-              +7 (999) 123-45-67
+              +7 (988) 654-32-10
             </a>
             <button
               onClick={() => scrollToSection('booking')}
