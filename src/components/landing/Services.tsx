@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Sparkles, Droplets, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Shield, Sparkles, Droplets, CheckCircle2, ArrowRight, Clock } from 'lucide-react';
 
 interface ServiceItem {
   id: string;
@@ -16,38 +16,38 @@ const SERVICES: ServiceItem[] = [
   {
     id: 'wash',
     title: 'Детейлинг-мойка',
-    price: от '3 500 ₽',
-    duration: '2-3 часа',
-    description: 'Трехфазная безопасная мойка кузова с очисткой дисков, продувкой и нанесением консерванта.',
-    features: ['Безопасная химия', 'Очистка дисков от колодочной пыли', 'Турбосушка сжатым воздухом'],
+    price: 'от 3 500 ₽',
+    duration: '2 - 3 часа',
+    description: 'Трехфазная безопасная мойка кузова с очисткой дисков от колодочной пыли, продувкой и консервацией.',
+    features: ['Безопасная химия', 'Очистка дисков и резины', 'Турбосушка сжатым воздухом'],
     icon: Droplets,
   },
   {
     id: 'polish',
     title: 'Восстановительная полировка',
-    price: от '25 000 ₽',
-    duration: '2-3 дня',
-    description: 'Глубокая многоэтапная полировка кузова для удаления царапин, паутинки и возвращения зеркального блеска.',
-    features: ['Удаление до 95% царапин', 'Защитный воск в подарок', 'Контроль толщины ЛКП микрометром'],
+    price: 'от 22 000 ₽',
+    duration: '2 - 3 дня',
+    description: 'Глубокая многоэтапная полировка кузова для удаления паутинки, царапин и возвращения зеркального блеска.',
+    features: ['Удаление до 95% царапин', 'Защитный воск в подарок', 'Замер ЛКП микрометром'],
     icon: Sparkles,
     popular: true,
   },
   {
     id: 'ceramic',
     title: 'Керамическое покрытие',
-    price: от '30 000 ₽',
-    duration: '1-2 дня',
-    description: 'Нанесение многослойной нанокерамики для супер-гидрофобного эффекта, защиты от выгорания и солей.',
-    features: ['Гидрофоб и грязеотталкивание', 'Глубокий насыщенный цвет', 'Срок службы от 2 лет'],
+    price: 'от 28 000 ₽',
+    duration: '1 - 2 дня',
+    description: 'Нанесение многослойной нанокерамики для супер-гидрофобного эффекта, солей и защиты от выгорания.',
+    features: ['Супер-гидрофоб и грязеотталкивание', 'Глубокий насыщенный цвет', 'Срок службы от 2 лет'],
     icon: Shield,
   },
   {
     id: 'ppf',
     title: 'Бронирование пленкой PPF',
-    price: от '90 000 ₽',
-    duration: '3-5 дней',
-    description: 'Оклейка зоны риска или всего кузова премиальным полиуретаном с самовосстановлением.',
-    features: ['Защита от скобов и гравия', 'Самозаживление царапин', 'Гарантия 5 лет'],
+    price: 'от 85 000 ₽',
+    duration: '3 - 5 дней',
+    description: 'Оклейка зоны риска или всего кузова премиальным полиуретаном с самовосстановлением от сколов.',
+    features: ['Защита от гравия и пескоструя', 'Самозаживление царапин', 'Гарантия 5 лет'],
     icon: Shield,
     popular: true,
   },
@@ -59,13 +59,13 @@ export function Services() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <span className="inline-block rounded-full bg-amber-500/10 px-3 py-1 text-xs font-black uppercase tracking-wider text-amber-400">
-            Наши услуги и цены
+            Услуги и сроки выполнения
           </span>
           <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white">
-            Профессиональный уход
+            Профессиональный уход в Пятигорске
           </h2>
           <p className="text-sm sm:text-base text-gray-400">
-            Используем только сертифицированное оборудование, оригинальные составы Koch Chemie, Meguiar’s и премиальные пленки SunTek.
+            Четкие сроки выполнения без задержек. Используем сертифицированное оборудование и оригинальные составы Koch Chemie и SunTek.
           </p>
         </div>
 
@@ -90,7 +90,8 @@ export function Services() {
                     <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-400 ring-1 ring-amber-500/30">
                       <Icon className="h-6 w-6" />
                     </span>
-                    <span className="font-mono text-xs font-bold text-gray-400">
+                    <span className="inline-flex items-center gap-1 font-mono text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-xl">
+                      <Clock className="h-3.5 w-3.5" />
                       {s.duration}
                     </span>
                   </div>

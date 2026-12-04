@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Sparkles, ArrowLeftRight } from 'lucide-react';
+import { ArrowLeftRight } from 'lucide-react';
 
 export function BeforeAfter() {
   const [sliderPosition, setSliderPosition] = useState(50);
@@ -11,13 +11,13 @@ export function BeforeAfter() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <span className="inline-block rounded-full bg-amber-500/10 px-3 py-1 text-xs font-black uppercase tracking-wider text-amber-400">
-            Результаты работы
+            Результаты работы студии
           </span>
           <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white">
             До и После детейлинга
           </h2>
           <p className="text-sm sm:text-base text-gray-400">
-            Перетащите ползунок, чтобы увидеть трансформацию лакокрасочного покрытия после восстановительной полировки и керамической защиты.
+            Перетащите ползунок, чтобы увидеть трансформацию лакокрасочного покрытия после восстановительной полировки и керамической защиты в Пятигорске.
           </p>
         </div>
 
@@ -67,10 +67,10 @@ export function BeforeAfter() {
 
             {/* Метки «ДО» и «ПОСЛЕ» */}
             <div className="absolute top-4 left-4 rounded-xl bg-black/70 px-3 py-1 font-mono text-xs font-black text-white backdrop-blur-md">
-              ДО (Царапины и мат)
+              ДО (Царапины и голограммы)
             </div>
             <div className="absolute top-4 right-4 rounded-xl bg-amber-500 px-3 py-1 font-mono text-xs font-black text-black backdrop-blur-md">
-              ПОСЛЕ (Зеркальный блеск)
+              ПОСЛЕ (Зеркальная защита)
             </div>
           </div>
         </div>
