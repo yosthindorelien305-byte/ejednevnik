@@ -14,6 +14,7 @@ import {
   Zap,
   ArrowRight,
   Check,
+  Send,
 } from 'lucide-react';
 import { hapticImpact } from '@/lib/telegram/webapp';
 
@@ -62,6 +63,8 @@ export default function DashboardHomePage() {
     { label: 'S', checked: true },
   ];
 
+  const botUsername = process.env.NEXT_PUBLIC_TELEGRAM_BOT_USERNAME || 'YourSmartDiaryBot';
+
   return (
     <div className="space-y-4 pb-24">
       {/* 1. ШАПКА: ПРИВЕТСТВИЕ И СТАТУС В СТИЛЕ PINTEREST GYM UI */}
@@ -76,10 +79,24 @@ export default function DashboardHomePage() {
           </h1>
         </div>
 
-        {/* Кнопка уведомлений с неоновой точкой активности */}
-        <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/5 bg-[#16161C] shadow-lg shadow-black/60">
-          <Bell className="h-5 w-5 text-[#8F90A6]" />
-          <span className="absolute top-2.5 right-2.5 h-2 w-2 rounded-full bg-[#C4F124] shadow-[0_0_6px_#C4F124]" />
+        <div className="flex items-center gap-2">
+          {/* Кнопка «Написать в Telegram» */}
+          <a
+            href={`https://t.me/${botUsername}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => hapticImpact('light')}
+            className="flex items-center gap-1.5 rounded-2xl bg-[#229ED9] px-3.5 py-2.5 text-xs font-black text-white shadow-lg shadow-[#229ED9]/25 transition-all hover:bg-[#1b85bd] active:scale-95"
+          >
+            <Send className="h-3.5 w-3.5 fill-current" />
+            <span className="hidden sm:inline">В Telegram</span>
+          </a>
+
+          {/* Кнопка уведомлений с неоновой точкой активности */}
+          <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/5 bg-[#16161C] shadow-lg shadow-black/60">
+            <Bell className="h-5 w-5 text-[#8F90A6]" />
+            <span className="absolute top-2.5 right-2.5 h-2 w-2 rounded-full bg-[#C4F124] shadow-[0_0_6px_#C4F124]" />
+          </div>
         </div>
       </header>
 
