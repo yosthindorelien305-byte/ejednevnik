@@ -347,6 +347,13 @@ export default function DashboardHomePage() {
           ))}
         </div>
       </section>
+
+      {/* ФУТЕР ГЛАВНОЙ СТРАНИЦЫ С ВЕРСИЕЙ ПРИЛОЖЕНИЯ */}
+      <footer className="pt-6 pb-2 text-center">
+        <p className="text-xs font-bold tracking-wide text-[#8F90A6]/80">
+          v1.1 Rizzards Edition
+        </p>
+      </footer>
     </div>
   );
 }
