@@ -51,9 +51,13 @@ export function Footer() {
 
           <div className="space-y-3">
             <h4 className="text-xs font-black uppercase tracking-wider text-white">
-              Социальные сети
+              Режим работы
             </h4>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 text-xs text-gray-300">
+              <Clock className="h-4 w-4 text-amber-400 shrink-0" />
+              <span>Ежедневно с 09:00 до 20:00</span>
+            </div>
+            <div className="flex items-center gap-3 pt-2">
               <a
                 href="#"
                 aria-label="Instagram"

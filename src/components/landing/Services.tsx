@@ -17,7 +17,7 @@ const SERVICES: ServiceItem[] = [
     id: 'wash',
     title: 'Детейлинг-мойка',
     price: 'от 3 500 ₽',
-    duration: '2 - 3 часа',
+    duration: '2-3 часа',
     description: 'Трехфазная безопасная мойка кузова с очисткой дисков от колодочной пыли, продувкой и консервацией.',
     features: ['Безопасная химия', 'Очистка дисков и резины', 'Турбосушка сжатым воздухом'],
     icon: Droplets,
@@ -25,18 +25,18 @@ const SERVICES: ServiceItem[] = [
   {
     id: 'polish',
     title: 'Восстановительная полировка',
-    price: 'от 22 000 ₽',
-    duration: '2 - 3 дня',
-    description: 'Глубокая многоэтапная полировка кузова для удаления паутинки, царапин и возвращения зеркального блеска.',
-    features: ['Удаление до 95% царапин', 'Защитный воск в подарок', 'Замер ЛКП микрометром'],
+    price: 'от 25 000 ₽',
+    duration: '2-3 дня',
+    description: 'Глубокая многоэтапная полировка кузова для удаления царапин, паутинки и возвращения зеркального блеска.',
+    features: ['Удаление до 95% царапин', 'Защитный воск в подарок', 'Контроль толщины ЛКП микрометром'],
     icon: Sparkles,
     popular: true,
   },
   {
     id: 'ceramic',
     title: 'Керамическое покрытие',
-    price: 'от 28 000 ₽',
-    duration: '1 - 2 дня',
+    price: 'от 30 000 ₽',
+    duration: '1-2 дня',
     description: 'Нанесение многослойной нанокерамики для супер-гидрофобного эффекта, солей и защиты от выгорания.',
     features: ['Супер-гидрофоб и грязеотталкивание', 'Глубокий насыщенный цвет', 'Срок службы от 2 лет'],
     icon: Shield,
@@ -44,8 +44,8 @@ const SERVICES: ServiceItem[] = [
   {
     id: 'ppf',
     title: 'Бронирование пленкой PPF',
-    price: 'от 85 000 ₽',
-    duration: '3 - 5 дней',
+    price: 'от 90 000 ₽',
+    duration: '3-5 дней',
     description: 'Оклейка зоны риска или всего кузова премиальным полиуретаном с самовосстановлением от сколов.',
     features: ['Защита от гравия и пескоструя', 'Самозаживление царапин', 'Гарантия 5 лет'],
     icon: Shield,
@@ -59,13 +59,13 @@ export function Services() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <span className="inline-block rounded-full bg-amber-500/10 px-3 py-1 text-xs font-black uppercase tracking-wider text-amber-400">
-            Услуги и сроки выполнения
+            Наши услуги и сроки выполнения
           </span>
           <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white">
             Профессиональный уход в Пятигорске
           </h2>
           <p className="text-sm sm:text-base text-gray-400">
-            Четкие сроки выполнения без задержек. Используем сертифицированное оборудование и оригинальные составы Koch Chemie и SunTek.
+            Четкие сроки выполнения без задержек. Используем сертифицированное оборудование, оригинальные составы Koch Chemie, Meguiar’s и премиальные пленки SunTek в Пятигорске.
           </p>
         </div>
 

@@ -105,6 +105,10 @@ export function Navbar() {
             Контакты
           </button>
           <div className="pt-4 border-t border-white/10 flex flex-col gap-3">
+            <div className="flex items-center gap-2 text-xs text-gray-400">
+              <MapPin className="h-4 w-4 text-amber-400" />
+              <span>г. Пятигорск, Черкесское шоссе, 15</span>
+            </div>
             <a
               href="tel:+78793234567"
               className="flex items-center gap-2 text-sm font-mono font-bold text-amber-400"

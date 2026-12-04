@@ -27,7 +27,7 @@ export function Hero() {
             </h1>
 
             <p className="max-w-xl mx-auto lg:mx-0 text-sm sm:text-base text-gray-400 leading-relaxed">
-              Профессиональная детальная мойка, восстановительная полировка, нанокерамика и бронирование полиуретановой пленкой PPF. Точное соблюдение сроков и гарантия качества в Пятигорске.
+              Профессиональная детальная мойка, полировка премиальными пастами, нанокерамика и бронирование полиуретановой пленкой PPF в Пятигорске с гарантией качества. Точное соблюдение сроков выполнения.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -71,7 +71,7 @@ export function Hero() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80"
-                  alt="Детейлинг студия в Пятигорске"
+                  alt="Детейлинг суперкара в Пятигорске"
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent opacity-80" />

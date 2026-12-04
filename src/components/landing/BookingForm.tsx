@@ -1,13 +1,14 @@
 'use client';
 
 import React, { useState } from 'react';
-import { CheckCircle2, Loader2, Calendar, Clock, Sparkles } from 'lucide-react';
+import { Send, CheckCircle2, Loader2, Calendar, Clock, Sparkles } from 'lucide-react';
 
 export function BookingForm() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [carModel, setCarModel] = useState('');
   const [service, setService] = useState('Детейлинг-мойка');
+  const [preferredDate, setPreferredDate] = useState('');
   const [comment, setComment] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
@@ -41,16 +42,16 @@ export function BookingForm() {
             className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"
           />
 
-          <div className="relative text-center space-y-4">
+          <div className="text-center space-y-4 relative">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-3.5 py-1 text-xs font-black uppercase tracking-wider text-amber-400">
               <Sparkles className="h-3.5 w-3.5" />
-              Запись в Пятигорске
+              Пятигорск · Запись на услуги
             </span>
             <h2 className="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">
               Забронируйте визит в студию
             </h2>
-            <p className="text-sm text-gray-400">
-              Оставьте заявку, и наш мастер свяжется с вами в течение 10 минут, уточнит детали и подтвердит точные сроки выполнения работ.
+            <p className="text-sm text-gray-400 max-w-xl mx-auto">
+              Оставьте заявку, и наш мастер свяжется с вами в течение 10 минут для уточнения точных сроков выполнения работ и подтверждения времени визита.
             </p>
           </div>
 
@@ -61,7 +62,7 @@ export function BookingForm() {
                 Заявка успешно принята!
               </h3>
               <p className="mt-2 text-xs text-gray-300 max-w-sm">
-                Спасибо, {name}! Мы зафиксировали вашу запись на услугу <strong className="text-amber-400">{service}</strong> ({carModel}).
+                Спасибо, {name}! Мы получили вашу заявку на обслуживание автомобиля {carModel} в Пятигорске (<strong className="text-amber-400">{service}</strong>). Перезваниваем для согласования точных сроков.
               </p>
               <div className="mt-4 inline-flex items-center gap-2 rounded-xl bg-black/40 px-4 py-2 font-mono text-xs text-amber-300 border border-amber-500/20">
                 <Clock className="h-4 w-4 text-amber-400" />
@@ -99,7 +100,7 @@ export function BookingForm() {
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+7 (999) 000-00-00"
+                    placeholder="+7 (988) 000-00-00"
                     className="w-full rounded-2xl border border-white/10 bg-gray-950 px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:border-amber-500 focus:outline-none"
                   />
                 </div>
@@ -134,6 +135,18 @@ export function BookingForm() {
                     <option value="Бронирование пленкой PPF">Бронирование пленкой PPF (3-5 дней)</option>
                   </select>
                 </div>
+              </div>
+
+              <div>
+                <label className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-gray-400">
+                  Желаемая дата визита
+                </label>
+                <input
+                  type="date"
+                  value={preferredDate}
+                  onChange={(e) => setPreferredDate(e.target.value)}
+                  className="w-full rounded-2xl border border-white/10 bg-gray-950 px-4 py-3 text-sm text-white focus:border-amber-500 focus:outline-none"
+                />
               </div>
 
               <div>
